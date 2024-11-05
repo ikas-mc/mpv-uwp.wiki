@@ -6,5 +6,9 @@ deps:
 
 https://github.com/ikas-mc/libplacebo-uwp/wiki
 
+https://github.com/plexinc/mpv-uwp-wasapi-helper
+
 https://github.com/videolan/vlc/blob/master/doc/BUILD-win32.md
+
+
 
